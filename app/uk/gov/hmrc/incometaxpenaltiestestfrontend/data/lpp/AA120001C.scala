@@ -48,7 +48,7 @@ object AA120001C extends UserDetailsData {
   }
 
   lazy val latePaymentPenaltyDetails2: LPPDetails = LatePaymentPenaltyDetails.lpp2Penalty(
-    ReportingPeriod(2027, None),
+    reportingPeriod1,
     2.19,
     principalChargeReference
   ).withChargeReference(principalChargeReference).copy(chargeClassificationValue = Some("RA"))

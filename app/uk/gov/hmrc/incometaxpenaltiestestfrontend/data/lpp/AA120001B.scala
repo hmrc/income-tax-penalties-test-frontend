@@ -37,13 +37,13 @@ object AA120001B extends UserDetailsData {
     )
   )
 
-  val reportingPeriod1 = ReportingPeriod(2025, None)
+  val reportingPeriod1 = ReportingPeriod(2026, None)
 
   lazy val latePaymentPenaltyDetails1: LPPDetails = LatePaymentPenaltyDetails.lpp2DueOrOverdue(
     reportingPeriod1,
     amount = 120.00,
     principalChargeReference
-  ).withChargeReference(principalChargeReference).withIncomeTaxPaid(reportingPeriod1, false).copy(chargeClassificationValue = Some("RA"))
+  ).withChargeReference(principalChargeReference).withIncomeTaxPaid(reportingPeriod1, false).copy(chargeClassificationValue = Some("RA"), penaltyChargeDueDate = Some("2026-04-21"))
 
   val latePaymentPenaltyDetails2: LPPDetails = LatePaymentPenaltyDetails.lpp1DueOrOverdue(
     reportingPeriod1,
