@@ -62,5 +62,4 @@ object AA120001B extends UserDetailsData {
   override val description: String = "2 LPPs Revenue Amendment - 31 + days, tax paid - (1 LPP2 DUE, 1 LPP1 DUE)"
   override val descriptionOverdue: Option[String] = Some("2 LPPs Revenue Amendment - 31 + days, tax paid - (1 LPP2 OVERDUE, 1 LPP1 OVERDUE)")
   override val timemachineDate: String = "10/04/2026"
-  override val timeMachineDateOverdue: Option[String] = Some("20/04/2026")
 }
