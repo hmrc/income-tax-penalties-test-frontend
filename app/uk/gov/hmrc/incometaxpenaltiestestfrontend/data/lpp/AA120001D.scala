@@ -46,15 +46,20 @@ object AA120001D extends UserDetailsData {
     ).withChargeReference(principalChargeReference).copy(chargeClassificationValue = Some("RA"))
   }
 
+  val latePaymentPenaltyDetails2: LPPDetails = LatePaymentPenaltyDetails.lpp2Paid(
+    reportingPeriod1,
+    amount = 60.00,
+    principalChargeReference
+  ).withChargeReference(principalChargeReference).copy(lpp1LRCalculationAmt = Some(2000.00), lpp1HRCalculationAmt = Some(2000.00)).copy(chargeClassificationValue = Some("RA"))
 
   override val lpp = Some(LPP(
     manualLPPIndicator = false,
-    lppDetails =  Some(Seq(latePaymentPenaltyDetails1))
+    lppDetails =  Some(Seq(latePaymentPenaltyDetails1, latePaymentPenaltyDetails2))
   ))
 
   override val nino: String = "AA120001D"
   override val mtdItId: String = "10000"
   override val utr: String = "1000010000"
-  override val description: String = "1 LPP Revenue Amendment - 15-30 days, tax paid - (1 LPP1 Paid)"
+  override val description: String = "2 LPPs Revenue Amendment - 15-30 days, tax paid - (1 LPP2 Paid 1 LPP1 Paid)"
   override val timemachineDate: String = "25/02/2026"
 }
