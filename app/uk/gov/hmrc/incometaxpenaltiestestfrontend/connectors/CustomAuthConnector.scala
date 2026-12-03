@@ -172,6 +172,6 @@ class CustomAuthConnector @Inject()(appConfig: AppConfig,
       .collect {
         case (key, Some(value)) => key -> Json.toJsFieldJsValueWrapper(value)
       }
-    Json.obj(onlyDefinedFields: _*)
+    Json.obj(onlyDefinedFields*)
   }
 }

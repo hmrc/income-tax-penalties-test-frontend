@@ -18,7 +18,7 @@ package uk.gov.hmrc.incometaxpenaltiestestfrontend.models
 
 import play.api.data.Forms.*
 import play.api.data.validation.Constraints.nonEmpty
-import play.api.data.{Form, Forms}
+import play.api.data.Form
 
 
 case class TimeMachineData(updateDownstreamDate: Boolean, updateItsaDate: Boolean, dateInput: String)

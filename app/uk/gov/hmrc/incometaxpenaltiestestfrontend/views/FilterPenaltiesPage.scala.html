@@ -27,7 +27,7 @@
     formWithCSRF: FormWithCSRF
 )
 
-@(form: Form[String], postAction: Call, radioItems: Seq[RadioItem], title: String)(implicit request: Request[_], messages: Messages)
+@(form: Form[String], postAction: Call, radioItems: Seq[RadioItem], title: String)(implicit request: Request[?], messages: Messages)
 
 @layout(pageTitle = s"$title - Manage your Income Tax updates - GOV.UK") {
 
