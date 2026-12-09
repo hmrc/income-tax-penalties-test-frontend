@@ -21,6 +21,7 @@ import uk.gov.hmrc.incometaxpenaltiestestfrontend.models.hip.JsonUtils
 
 import java.security.SecureRandom
 import scala.language.postfixOps
+import scala.annotation.unused
 
 case class LPPDetails(principalChargeReference: String,
                       supplement: Option[Boolean] = Some(false),
@@ -143,7 +144,7 @@ case class LPPDetails(principalChargeReference: String,
     copy(principalChargeMainTr = "4915", principalChargeDueDate = "2028-03-19", penaltyChargeDueDate = Some("2028-05-19"))
   }
 
-  def withSupplementary(supplement: Option[Boolean]): LPPDetails =
+  def withSupplementary(@unused supplement: Option[Boolean]): LPPDetails =
     copy(supplement = Some(true))
 
 }
@@ -160,7 +161,7 @@ object LPPDetails extends JsonUtils {
             chargeRef: Option[String] = None): LPPDetails = {
     val randomInt = secureRandom.nextInt(100) + 1000
     val principleChargeRef = chargeRef.getOrElse("XJ00261606" + randomInt.toString)
-    val (amountAccruing, amountPosted, outstandingPenalty): (BigDecimal, BigDecimal, Option[BigDecimal]) = status match {
+    val (amountAccruing, amountPosted, outstandingPenalty) = status match {
       case "A" => (amount, BigDecimal(0.00), None)
       case _ => (BigDecimal(0.00), amount, Some(amount))
     }

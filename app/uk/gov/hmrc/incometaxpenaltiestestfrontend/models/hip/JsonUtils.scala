@@ -21,7 +21,7 @@ import uk.gov.hmrc.incometaxpenaltiestestfrontend.models.hip.penaltyDetails.{App
 
 trait JsonUtils {
   def jsonObjNoNulls(fields: (String, Json.JsValueWrapper)*): JsObject =
-    JsObject(Json.obj(fields:_*).fields.filterNot(_._2 == JsNull).filterNot(_._2 == Json.obj()))
+    JsObject(Json.obj(fields*).fields.filterNot(_._2 == JsNull).filterNot(_._2 == Json.obj()))
 
   implicit val formatLppDetails: Format[LPPDetails] = new Format[LPPDetails] {
     override def reads(json: JsValue): JsResult[LPPDetails] = {

@@ -39,7 +39,7 @@ class ErrorHandlerSpec extends AnyWordSpec
 
   "standardErrorTemplate" should {
     "render HTML" in {
-      val html = handler.standardErrorTemplate("title", "heading", "message")(fakeRequest).futureValue
+      val html = handler.standardErrorTemplate("title", "heading", "message")(using fakeRequest).futureValue
       html.contentType shouldBe "text/html"
     }
   }
