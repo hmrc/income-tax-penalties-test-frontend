@@ -39,21 +39,21 @@ object AA411110A extends UserDetailsData {
     .withPenaltyNumber("005000001009")
 
   val lspPenalty2: LSPDetails = LateSubmissionPenaltyDetails.active(
-      ReportingPeriod(2027, Some(2)),
+      ReportingPeriod(2027, None),
       penaltyOrder = "3",
       returnSubmitted = true,
       addAdditionalIncomeSource = true)
     .withPenaltyNumber("005000001005")
 
   val lspPenalty3: LSPDetails = LateSubmissionPenaltyDetails.active(
-      ReportingPeriod(2027, Some(1)),
+      ReportingPeriod(2027, None),
       penaltyOrder = "2",
       returnSubmitted = true,
       addAdditionalIncomeSource = true)
     .withPenaltyNumber("005000001063")
 
   val lspPenalty4: LSPDetails = LateSubmissionPenaltyDetails.active(
-      ReportingPeriod(2027, Some(0)),
+      ReportingPeriod(2027, None),
       returnSubmitted = true,
       addAdditionalIncomeSource = true)
     .withPenaltyNumber("005000001055")
@@ -66,14 +66,14 @@ object AA411110A extends UserDetailsData {
   override def optComplianceData: Option[CompliancePayload] = Some(
     CompliancePayload.apply(nino)
       .withObligationDetail(ReportingPeriod(2028, None), false)
-      .withObligationDetail(ReportingPeriod(2028, Some(2)), false)
-      .withObligationDetail(ReportingPeriod(2028, Some(1)), false)
-      .withObligationDetail(ReportingPeriod(2028, Some(0)), false)
-      .withObligationDetail(ReportingPeriod(2027, Some(3)), false)
+      .withObligationDetail(ReportingPeriod(2028, None), false)
+      .withObligationDetail(ReportingPeriod(2028, None), false)
+      .withObligationDetail(ReportingPeriod(2028, None), false)
       .withObligationDetail(ReportingPeriod(2027, None), false)
-      .withObligationDetail(ReportingPeriod(2027, Some(2)), true)
-      .withObligationDetail(ReportingPeriod(2027, Some(1)), true)
-      .withObligationDetail(ReportingPeriod(2027, Some(0)), true)
+      .withObligationDetail(ReportingPeriod(2027, None), false)
+      .withObligationDetail(ReportingPeriod(2027, None), true)
+      .withObligationDetail(ReportingPeriod(2027, None), true)
+      .withObligationDetail(ReportingPeriod(2027, None), true)
   )
 
   override val nino: String = "AA411110A"

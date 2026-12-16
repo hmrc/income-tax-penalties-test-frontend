@@ -28,12 +28,12 @@ object AB311110A extends UserDetailsData {
   )
 
   val lspPenalty1: LSPDetails = LateSubmissionPenaltyDetails.active(
-    ReportingPeriod(2027, Some(0)),
+    ReportingPeriod(2027, None),
     penaltyOrder = "3",
     addAdditionalIncomeSource = true).withPenaltyNumber("005000001009")
 
   val lspPenalty2: LSPDetails = LateSubmissionPenaltyDetails.active(
-    ReportingPeriod(2026, Some(3)),
+    ReportingPeriod(2026, None),
     penaltyOrder = "2",
     returnSubmitted = true,
     addAdditionalIncomeSource = true).withPenaltyNumber("005000001055")

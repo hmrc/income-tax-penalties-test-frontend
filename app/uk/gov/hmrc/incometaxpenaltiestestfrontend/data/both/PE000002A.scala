@@ -43,7 +43,7 @@ object PE000002A extends UserDetailsData {
   )
 
   val lspPenalty1: LSPDetails = LateSubmissionPenaltyDetails.active(
-      ReportingPeriod(2027, Some(3)),
+      ReportingPeriod(2027, None),
       returnSubmitted = true
     )
     .withPenaltyNumber("005000001089")

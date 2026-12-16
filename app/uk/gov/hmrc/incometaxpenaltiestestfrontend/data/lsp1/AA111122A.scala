@@ -30,7 +30,7 @@ object AA111122A extends UserDetailsData {
   val appealInformation = AppealInformation.create("UnderAppeal", "Tribunal")
   private val penaltyNumber = "005000001073"
   val lspPenalty1: LSPDetails = LateSubmissionPenaltyDetails.active(
-      ReportingPeriod(2027, Some(1)),
+      ReportingPeriod(2027, None),
       returnSubmitted = true,
       addAdditionalIncomeSource = true)
     .withAppealInformation(appealInformation).withPenaltyNumber(penaltyNumber)

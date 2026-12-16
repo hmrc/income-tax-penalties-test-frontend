@@ -38,18 +38,18 @@ object AA400000A extends UserDetailsData {
     ).withPenaltyNumber("005000001026")
 
   val lspPenalty2: LSPDetails = LateSubmissionPenaltyDetails.active(
-    ReportingPeriod(2027, Some(2)),
+    ReportingPeriod(2027, None),
     penaltyOrder = "3",
     returnSubmitted = true
   ).withPenaltyNumber("005000001051")
 
   val lspPenalty3: LSPDetails = LateSubmissionPenaltyDetails.active(
-    ReportingPeriod(2027, Some(1)),
+    ReportingPeriod(2027, None),
     penaltyOrder = "2"
   ).withPenaltyNumber("005000001095")
 
   val lspPenalty4: LSPDetails = LateSubmissionPenaltyDetails.active(
-    ReportingPeriod(2027, Some(0))
+    ReportingPeriod(2027, None)
   ).withPenaltyNumber("005000001086")
 
   override val lsp: Option[LSP] = Some(LSP(
@@ -60,14 +60,14 @@ object AA400000A extends UserDetailsData {
   override def optComplianceData: Option[CompliancePayload] = Some(
     CompliancePayload.apply(nino)
       .withObligationDetail(ReportingPeriod(2028, None), false)
-      .withObligationDetail(ReportingPeriod(2028, Some(3)), false)
-      .withObligationDetail(ReportingPeriod(2028, Some(1)), false)
-      .withObligationDetail(ReportingPeriod(2028, Some(0)), false)
-      .withObligationDetail(ReportingPeriod(2027, Some(3)), false)
+      .withObligationDetail(ReportingPeriod(2028, None), false)
+      .withObligationDetail(ReportingPeriod(2028, None), false)
+      .withObligationDetail(ReportingPeriod(2028, None), false)
       .withObligationDetail(ReportingPeriod(2027, None), false)
-      .withObligationDetail(ReportingPeriod(2027, Some(2)), true)
-      .withObligationDetail(ReportingPeriod(2027, Some(1)), true)
-      .withObligationDetail(ReportingPeriod(2027, Some(0)), true)
+      .withObligationDetail(ReportingPeriod(2027, None), false)
+      .withObligationDetail(ReportingPeriod(2027, None), true)
+      .withObligationDetail(ReportingPeriod(2027, None), true)
+      .withObligationDetail(ReportingPeriod(2027, None), true)
   )
 
   override val nino: String = "AA400000A"

@@ -36,7 +36,7 @@ object AB511140A extends UserDetailsData {
     .withPenaltyNumber("005000001019")
 
   val lspPenalty2: LSPDetails = LateSubmissionPenaltyDetails.paid(
-      ReportingPeriod(2027, Some(2)),
+      ReportingPeriod(2027, None),
       penaltyOrder = "4",
       addAdditionalIncomeSource = true)
     .withPenaltyCategory("T")
@@ -46,7 +46,7 @@ object AB511140A extends UserDetailsData {
     .withPenaltyNumber("005000001054")
 
   val lspPenalty3: LSPDetails = LateSubmissionPenaltyDetails.active(
-      ReportingPeriod(2027, Some(1)),
+      ReportingPeriod(2027, None),
       penaltyOrder = "3",
       addAdditionalIncomeSource = true)
     .withPenaltyCategory("T")
@@ -56,14 +56,14 @@ object AB511140A extends UserDetailsData {
     .withPenaltyNumber("005000001029")
 
   val lspPenalty4: LSPDetails = LateSubmissionPenaltyDetails.active(
-      ReportingPeriod(2027, Some(0)),
+      ReportingPeriod(2027, None),
       penaltyOrder = "2",
       returnSubmitted = true,
       addAdditionalIncomeSource = true)
     .withPenaltyNumber("005000001044")
 
   val lspPenalty5: LSPDetails = LateSubmissionPenaltyDetails.active(
-      ReportingPeriod(2026, Some(3)),
+      ReportingPeriod(2026, None),
       returnSubmitted = true,
       addAdditionalIncomeSource = true)
     .withPenaltyNumber("005000001024")
@@ -82,15 +82,15 @@ object AB511140A extends UserDetailsData {
 
   override def optComplianceData: Option[CompliancePayload] = Some(
     CompliancePayload.apply(nino)
-      .withObligationDetail(ReportingPeriod(2028, Some(2)), false)
-      .withObligationDetail(ReportingPeriod(2028, Some(1)), false)
-      .withObligationDetail(ReportingPeriod(2028, Some(0)), false)
-      .withObligationDetail(ReportingPeriod(2027, Some(3)), false)
+      .withObligationDetail(ReportingPeriod(2028, None), false)
+      .withObligationDetail(ReportingPeriod(2028, None), false)
+      .withObligationDetail(ReportingPeriod(2028, None), false)
       .withObligationDetail(ReportingPeriod(2027, None), false)
-      .withObligationDetail(ReportingPeriod(2027, Some(2)), true)
-      .withObligationDetail(ReportingPeriod(2027, Some(1)), true)
-      .withObligationDetail(ReportingPeriod(2027, Some(0)), true)
-      .withObligationDetail(ReportingPeriod(2026, Some(3)), false)
+      .withObligationDetail(ReportingPeriod(2027, None), false)
+      .withObligationDetail(ReportingPeriod(2027, None), true)
+      .withObligationDetail(ReportingPeriod(2027, None), true)
+      .withObligationDetail(ReportingPeriod(2027, None), true)
+      .withObligationDetail(ReportingPeriod(2026, None), false)
       .withObligationDetail(ReportingPeriod(2026, None), true)
   )
 

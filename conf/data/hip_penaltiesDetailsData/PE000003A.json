@@ -15,59 +15,59 @@
           },
           "lspDetails" : [ {
             "penaltyNumber" : "005000001037",
-            "penaltyCreationDate" : "2027-08-07",
-            "penaltyExpiryDate" : "2029-09-07",
+            "penaltyCreationDate" : "2028-01-31",
+            "penaltyExpiryDate" : "2030-02-28",
             "triggeringProcess" : "ICRU",
             "penaltyOrder" : "4",
             "penaltyCategory" : "T",
             "penaltyStatus" : "Active",
-            "communicationsDate" : "2027-08-07",
+            "communicationsDate" : "2028-01-31",
             "lateSubmissions" : [ {
               "lateSubmissionID" : "001",
               "incomeSource" : "JB Painting and Decorating",
               "taxReturnStatus" : "Fulfilled",
-              "taxPeriodStartDate" : "2027-04-06",
-              "taxPeriodEndDate" : "2027-07-05",
-              "taxPeriodDueDate" : "2027-08-07",
-              "returnReceiptDate" : "2027-09-01"
+              "taxPeriodStartDate" : "2026-04-06",
+              "taxPeriodEndDate" : "2027-04-05",
+              "taxPeriodDueDate" : "2028-01-31",
+              "returnReceiptDate" : "2028-02-23"
             } ],
             "chargeAmount" : 200,
             "chargeOutstandingAmount" : 200,
-            "chargeDueDate" : "2027-09-21"
+            "chargeDueDate" : "2028-03-16"
           }, {
             "penaltyNumber" : "005000001068",
-            "penaltyCreationDate" : "2027-05-07",
-            "penaltyExpiryDate" : "2029-06-07",
+            "penaltyCreationDate" : "2028-01-31",
+            "penaltyExpiryDate" : "2030-02-28",
             "triggeringProcess" : "ICRU",
             "penaltyOrder" : "3",
             "penaltyCategory" : "P",
             "penaltyStatus" : "Active",
-            "communicationsDate" : "2027-05-07",
+            "communicationsDate" : "2028-01-31",
             "lateSubmissions" : [ {
               "lateSubmissionID" : "001",
               "incomeSource" : "JB Painting and Decorating",
               "taxReturnStatus" : "Fulfilled",
-              "taxPeriodStartDate" : "2027-01-06",
+              "taxPeriodStartDate" : "2026-04-06",
               "taxPeriodEndDate" : "2027-04-05",
-              "taxPeriodDueDate" : "2027-05-07",
-              "returnReceiptDate" : "2027-06-01"
+              "taxPeriodDueDate" : "2028-01-31",
+              "returnReceiptDate" : "2028-02-23"
             } ]
           }, {
             "penaltyNumber" : "005000001022",
-            "penaltyCreationDate" : "2027-02-07",
-            "penaltyExpiryDate" : "2029-03-07",
+            "penaltyCreationDate" : "2027-01-31",
+            "penaltyExpiryDate" : "2029-02-28",
             "triggeringProcess" : "ICRU",
             "penaltyOrder" : "2",
             "penaltyCategory" : "P",
             "penaltyStatus" : "Active",
-            "communicationsDate" : "2027-02-07",
+            "communicationsDate" : "2027-01-31",
             "lateSubmissions" : [ {
               "lateSubmissionID" : "001",
               "incomeSource" : "JB Painting and Decorating",
               "taxReturnStatus" : "Open",
-              "taxPeriodStartDate" : "2026-10-06",
-              "taxPeriodEndDate" : "2027-01-05",
-              "taxPeriodDueDate" : "2027-02-07"
+              "taxPeriodStartDate" : "2025-04-06",
+              "taxPeriodEndDate" : "2026-04-05",
+              "taxPeriodDueDate" : "2027-01-31"
             } ]
           }, {
             "penaltyNumber" : "005000001075",

@@ -26,7 +26,7 @@ object AA000000C extends UserDetailsData {
   val lspSummary = LSPSummary()
   private val penaltyNumber: String = "005000001005"
   val lspPenalty1: LSPDetails = LateSubmissionPenaltyDetails.expired(
-    ReportingPeriod(2025, Some(1))).withPenaltyNumber(penaltyNumber)
+    ReportingPeriod(2025, None)).withPenaltyNumber(penaltyNumber)
 
   override val lsp: Option[LSP] = Some(LSP(
     lspSummary = lspSummary,

@@ -28,14 +28,14 @@ object AB511130A extends UserDetailsData {
     pocAchievementDate = Some("2028-08-07")
   )
   val lspPenalty1a: LSPDetails = LateSubmissionPenaltyDetails.cancelledLateSubmissionPenalty(
-      ReportingPeriod(2028, Some(0)),
+      ReportingPeriod(2028, None),
       addAdditionalIncomeSource = true,
       appealLevel = "Tribunal")
     .withPenaltyCategory("T")
     .withPenaltyNumber("005000001043")
 
   val lspPenalty1b: LSPDetails = LateSubmissionPenaltyDetails.cancelledLateSubmissionPenalty(
-      ReportingPeriod(2027, Some(3)),
+      ReportingPeriod(2027, None),
       addAdditionalIncomeSource = true,
       appealLevel = "Second")
     .withPenaltyCategory("T")
@@ -48,7 +48,7 @@ object AB511130A extends UserDetailsData {
     .withPenaltyNumber("005000001060")
 
   val lspPenalty2: LSPDetails = LateSubmissionPenaltyDetails.paid(
-      ReportingPeriod(2027, Some(2)),
+      ReportingPeriod(2027, None),
       penaltyOrder = "5",
       addAdditionalIncomeSource = true)
     .withPenaltyCategory("T")
@@ -58,7 +58,7 @@ object AB511130A extends UserDetailsData {
     .withPenaltyNumber("005000001077")
 
   val lspPenalty3: LSPDetails = LateSubmissionPenaltyDetails.paid(
-      ReportingPeriod(2027, Some(1)),
+      ReportingPeriod(2027, None),
       penaltyOrder = "4",
       addAdditionalIncomeSource = true)
     .withPenaltyCategory("T")
@@ -68,14 +68,14 @@ object AB511130A extends UserDetailsData {
     .withPenaltyNumber("005000001039")
 
   val lspPenalty4: LSPDetails = LateSubmissionPenaltyDetails.active(
-      ReportingPeriod(2027, Some(0)),
+      ReportingPeriod(2027, None),
       penaltyOrder = "3",
       returnSubmitted = true,
       addAdditionalIncomeSource = true)
     .withPenaltyNumber("005000001070")
 
   val lspPenalty5: LSPDetails = LateSubmissionPenaltyDetails.active(
-      ReportingPeriod(2026, Some(3)),
+      ReportingPeriod(2026, None),
       penaltyOrder = "2",
       returnSubmitted = true,
       addAdditionalIncomeSource = true)
@@ -98,14 +98,14 @@ object AB511130A extends UserDetailsData {
 
   override def optComplianceData: Option[CompliancePayload] = Some(
     CompliancePayload.apply(nino)
-      .withObligationDetail(ReportingPeriod(2028, Some(1)), false)
-      .withObligationDetail(ReportingPeriod(2028, Some(0)), true)
-      .withObligationDetail(ReportingPeriod(2027, Some(3)), true)
+      .withObligationDetail(ReportingPeriod(2028, None), false)
+      .withObligationDetail(ReportingPeriod(2028, None), true)
       .withObligationDetail(ReportingPeriod(2027, None), true)
-      .withObligationDetail(ReportingPeriod(2027, Some(2)), true)
-      .withObligationDetail(ReportingPeriod(2027, Some(1)), true)
-      .withObligationDetail(ReportingPeriod(2027, Some(0)), true)
-      .withObligationDetail(ReportingPeriod(2026, Some(3)), true)
+      .withObligationDetail(ReportingPeriod(2027, None), true)
+      .withObligationDetail(ReportingPeriod(2027, None), true)
+      .withObligationDetail(ReportingPeriod(2027, None), true)
+      .withObligationDetail(ReportingPeriod(2027, None), true)
+      .withObligationDetail(ReportingPeriod(2026, None), true)
       .withObligationDetail(ReportingPeriod(2026, None), true)
   )
 

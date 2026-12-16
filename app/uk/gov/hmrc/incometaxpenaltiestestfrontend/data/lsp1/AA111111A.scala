@@ -29,7 +29,7 @@ object AA111111A extends UserDetailsData {
   )
   private val penaltyNumber: String = "005000001091"
   val lspPenalty1: LSPDetails = LateSubmissionPenaltyDetails.active(
-    ReportingPeriod(2027, Some(1)),
+    ReportingPeriod(2027, None),
     returnSubmitted = true,
     addAdditionalIncomeSource = true).withPenaltyNumber(penaltyNumber)
 

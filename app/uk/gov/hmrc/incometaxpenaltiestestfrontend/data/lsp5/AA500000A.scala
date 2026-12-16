@@ -28,7 +28,7 @@ object AA500000A extends UserDetailsData {
     pocAchievementDate = Some("2029-02-07")
   )
   val lspPenalty1: LSPDetails = LateSubmissionPenaltyDetails.dueOrOverdue(
-      ReportingPeriod(2027, Some(3)),
+      ReportingPeriod(2027, None),
       penaltyOrder = "5"
     ).withPenaltyCategory("T")
     .withAppealInformation(
@@ -46,7 +46,7 @@ object AA500000A extends UserDetailsData {
     .withPenaltyNumber("005000001036")
 
   val lspPenalty3: LSPDetails = LateSubmissionPenaltyDetails.active(
-      ReportingPeriod(2027, Some(2)),
+      ReportingPeriod(2027, None),
       penaltyOrder = "3"
     ).withAppealInformation(
       AppealInformation.create("UnderAppeal", "Tribunal")
@@ -54,7 +54,7 @@ object AA500000A extends UserDetailsData {
     .withPenaltyNumber("005000001043")
 
   val lspPenalty4: LSPDetails = LateSubmissionPenaltyDetails.active(
-      ReportingPeriod(2027, Some(1)),
+      ReportingPeriod(2027, None),
       penaltyOrder = "2",
       returnSubmitted = true
     ).withAppealInformation(
@@ -63,7 +63,7 @@ object AA500000A extends UserDetailsData {
     .withPenaltyNumber("005000001043")
 
   val lspPenalty5: LSPDetails = LateSubmissionPenaltyDetails.active(
-      ReportingPeriod(2027, Some(0)),
+      ReportingPeriod(2027, None),
       returnSubmitted = true
     ).withAppealInformation(
       AppealInformation.create("UnderAppeal", "First")
@@ -77,16 +77,16 @@ object AA500000A extends UserDetailsData {
 
   override def optComplianceData: Option[CompliancePayload] = Some(
     CompliancePayload.apply(nino)
-      .withObligationDetail(ReportingPeriod(2028, Some(3)), false)
       .withObligationDetail(ReportingPeriod(2028, None), false)
-      .withObligationDetail(ReportingPeriod(2028, Some(2)), false)
-      .withObligationDetail(ReportingPeriod(2028, Some(1)), false)
-      .withObligationDetail(ReportingPeriod(2028, Some(0)), false)
-      .withObligationDetail(ReportingPeriod(2027, Some(3)), false)
+      .withObligationDetail(ReportingPeriod(2028, None), false)
+      .withObligationDetail(ReportingPeriod(2028, None), false)
+      .withObligationDetail(ReportingPeriod(2028, None), false)
+      .withObligationDetail(ReportingPeriod(2028, None), false)
+      .withObligationDetail(ReportingPeriod(2027, None), false)
       .withObligationDetail(ReportingPeriod(2027, None), true)
-      .withObligationDetail(ReportingPeriod(2027, Some(2)), false)
-      .withObligationDetail(ReportingPeriod(2027, Some(1)), true)
-      .withObligationDetail(ReportingPeriod(2027, Some(0)), true)
+      .withObligationDetail(ReportingPeriod(2027, None), false)
+      .withObligationDetail(ReportingPeriod(2027, None), true)
+      .withObligationDetail(ReportingPeriod(2027, None), true)
   )
 
   override val nino: String = "AA500000A"
