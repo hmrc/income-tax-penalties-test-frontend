@@ -29,21 +29,21 @@ object PE000001A extends UserDetailsData {
   )
 
   val lspPenalty1: LSPDetails = LateSubmissionPenaltyDetails.dueOrOverdue(
-      ReportingPeriod(2027, Some(1)),
+      ReportingPeriod(2027, Some(1), true),
       penaltyOrder = "4",
       returnSubmitted = true
     ).withPenaltyCategory("T")
     .withPenaltyNumber("005000001072")
 
   val lspPenalty2: LSPDetails = LateSubmissionPenaltyDetails.active(
-      ReportingPeriod(2027, Some(0)),
+      ReportingPeriod(2027, Some(0), true),
       penaltyOrder = "3",
       returnSubmitted = true
     )
     .withPenaltyNumber("005000001092")
 
   val lspPenalty3: LSPDetails = LateSubmissionPenaltyDetails.active(
-      ReportingPeriod(2026, Some(3)),
+      ReportingPeriod(2026, Some(3), true),
       penaltyOrder = "2"
     )
     .withPenaltyNumber("005000001040")

@@ -28,7 +28,7 @@ object AA500000A extends UserDetailsData {
     pocAchievementDate = Some("2029-02-07")
   )
   val lspPenalty1: LSPDetails = LateSubmissionPenaltyDetails.dueOrOverdue(
-      ReportingPeriod(2027, Some(3)),
+      ReportingPeriod(2027, Some(3), true),
       penaltyOrder = "5"
     ).withPenaltyCategory("T")
     .withAppealInformation(
@@ -46,7 +46,7 @@ object AA500000A extends UserDetailsData {
     .withPenaltyNumber("005000001036")
 
   val lspPenalty3: LSPDetails = LateSubmissionPenaltyDetails.active(
-      ReportingPeriod(2027, Some(2)),
+      ReportingPeriod(2027, Some(2), true),
       penaltyOrder = "3"
     ).withAppealInformation(
       AppealInformation.create("UnderAppeal", "Tribunal")
@@ -54,7 +54,7 @@ object AA500000A extends UserDetailsData {
     .withPenaltyNumber("005000001043")
 
   val lspPenalty4: LSPDetails = LateSubmissionPenaltyDetails.active(
-      ReportingPeriod(2027, Some(1)),
+      ReportingPeriod(2027, Some(1), true),
       penaltyOrder = "2",
       returnSubmitted = true
     ).withAppealInformation(
@@ -63,7 +63,7 @@ object AA500000A extends UserDetailsData {
     .withPenaltyNumber("005000001043")
 
   val lspPenalty5: LSPDetails = LateSubmissionPenaltyDetails.active(
-      ReportingPeriod(2027, Some(0)),
+      ReportingPeriod(2027, Some(0), true),
       returnSubmitted = true
     ).withAppealInformation(
       AppealInformation.create("UnderAppeal", "First")

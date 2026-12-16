@@ -26,14 +26,14 @@
               "incomeSource" : "JB Painting and Decorating",
               "taxReturnStatus" : "Open",
               "taxPeriodStartDate" : "2027-04-06",
-              "taxPeriodEndDate" : "2027-07-05",
+              "taxPeriodEndDate" : "2028-04-05",
               "taxPeriodDueDate" : "2027-08-07"
             }, {
               "lateSubmissionID" : "002",
               "incomeSource" : "UK property rental income",
               "taxReturnStatus" : "Open",
               "taxPeriodStartDate" : "2027-04-06",
-              "taxPeriodEndDate" : "2027-07-05",
+              "taxPeriodEndDate" : "2028-04-05",
               "taxPeriodDueDate" : "2027-08-07"
             } ]
           } ]

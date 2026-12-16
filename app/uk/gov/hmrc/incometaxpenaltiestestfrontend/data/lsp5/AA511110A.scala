@@ -39,7 +39,7 @@ object AA511110A extends UserDetailsData {
     .withPenaltyNumber("005000001077")
 
   val lspPenalty2: LSPDetails = LateSubmissionPenaltyDetails.paid(
-      ReportingPeriod(2028, Some(2)),
+      ReportingPeriod(2028, Some(2), true),
       penaltyOrder = "4",
       addAdditionalIncomeSource = true)
     .withPenaltyCategory("T")
@@ -49,14 +49,14 @@ object AA511110A extends UserDetailsData {
     .withPenaltyNumber("005000001087")
 
   val lspPenalty3: LSPDetails = LateSubmissionPenaltyDetails.active(
-      ReportingPeriod(2028, Some(1)),
+      ReportingPeriod(2028, Some(1), true),
       penaltyOrder = "3",
       returnSubmitted = true,
       addAdditionalIncomeSource = true)
     .withPenaltyNumber("005000001082")
 
   val lspPenalty4: LSPDetails = LateSubmissionPenaltyDetails.active(
-      ReportingPeriod(2028, Some(0)),
+      ReportingPeriod(2028, Some(0), true),
       penaltyOrder = "2",
       returnSubmitted = true,
       addAdditionalIncomeSource = true).withAppealInformation(
@@ -65,7 +65,7 @@ object AA511110A extends UserDetailsData {
     .withPenaltyNumber("005000001001")
 
   val lspPenalty5: LSPDetails = LateSubmissionPenaltyDetails.active(
-      ReportingPeriod(2027, Some(3)),
+      ReportingPeriod(2027, Some(3), true),
       returnSubmitted = true,
       addAdditionalIncomeSource = true)
     .withAppealInformation(AppealInformation.create("Rejected", "Second"))

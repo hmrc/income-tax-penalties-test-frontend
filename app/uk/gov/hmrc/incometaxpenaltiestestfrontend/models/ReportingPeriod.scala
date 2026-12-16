@@ -19,14 +19,14 @@ package uk.gov.hmrc.incometaxpenaltiestestfrontend.models
 import java.time.LocalDate
 import java.time.format.DateTimeFormatter
 
-case class ReportingPeriod(year: Int, optQuarter: Option[Int]) {
+case class ReportingPeriod(year: Int, optQuarter: Option[Int], useFullTaxYearDates: Boolean = true) {
 
-  val taxYearStart = optQuarter match {
+  private val reportingPeriodStart = optQuarter match {
     case Some(quarter) => LocalDate.of(year, quarter * 3 + 1, 6)
     case _ => LocalDate.of(year - 1, 4, 6)
   }
 
-  val taxYearEnd = optQuarter match {
+  private val reportingPeriodEnd = optQuarter match {
     case None => LocalDate.of(year, 4, 5)
     case Some(quarter) =>
       val (endYear, nextQuarter) = if(quarter == 3) {
@@ -34,13 +34,15 @@ case class ReportingPeriod(year: Int, optQuarter: Option[Int]) {
       } else (year, quarter + 1)
       LocalDate.of(endYear, nextQuarter * 3 + 1, 5)
   }
+  val taxYearStart = if(useFullTaxYearDates) LocalDate.of(year, 4, 6) else reportingPeriodStart
+  val taxYearEnd = if(useFullTaxYearDates) LocalDate.of(year + 1, 4, 5) else reportingPeriodEnd
   val dateTimeFormatter = DateTimeFormatter.ISO_LOCAL_DATE
   val taxPeriodStartDate = taxYearStart.format(dateTimeFormatter)
   val taxPeriodEndDate = taxYearEnd.format(dateTimeFormatter)
   val taxDueDate = if(optQuarter.isEmpty){
     LocalDate.of(year + 1, 1, 31)
   } else {
-    taxYearEnd.plusMonths(1).plusDays(2)
+    reportingPeriodEnd.plusMonths(1).plusDays(2)
   }
   val taxPeriodDueDate = taxDueDate.format(dateTimeFormatter)
   val penaltyChargeCreationDate: Boolean => String = isDay15to30 => if(isDay15to30) {

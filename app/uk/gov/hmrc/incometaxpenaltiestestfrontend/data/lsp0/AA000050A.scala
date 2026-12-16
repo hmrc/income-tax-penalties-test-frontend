@@ -28,19 +28,19 @@ object AA000050A extends UserDetailsData {
   )
 
   val lspPenalty1: LSPDetails = LateSubmissionPenaltyDetails.expired(
-    ReportingPeriod(2026, Some(2)),
+    ReportingPeriod(2026, Some(2), true),
     addAdditionalIncomeSource = true).withPenaltyNumber("005000001085")
 
   val lspPenalty2: LSPDetails = LateSubmissionPenaltyDetails.expired(
-    ReportingPeriod(2026, Some(1)),
+    ReportingPeriod(2026, Some(1), true),
     addAdditionalIncomeSource = true).withPenaltyNumber("005000001072")
 
   val lspPenalty3: LSPDetails = LateSubmissionPenaltyDetails.expired(
-    ReportingPeriod(2026, Some(0)),
+    ReportingPeriod(2026, Some(0), true),
     addAdditionalIncomeSource = true).withPenaltyNumber("005000001096")
 
   val lspPenalty4: LSPDetails = LateSubmissionPenaltyDetails.expired(
-    ReportingPeriod(2025, Some(3)),
+    ReportingPeriod(2025, Some(3), true),
     addAdditionalIncomeSource = true).withPenaltyNumber("005000001058")
 
   val lspPenalty5: LSPDetails = LateSubmissionPenaltyDetails.expired(
