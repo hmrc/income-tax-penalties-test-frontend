@@ -27,12 +27,12 @@ object PE000000A extends UserDetailsData {
   )
 
   val lspPenalty1: LSPDetails = LateSubmissionPenaltyDetails.active(
-      ReportingPeriod(2027, Some(1)),
+      ReportingPeriod(2027, Some(1), true),
       returnSubmitted = true)
     .withPenaltyNumber("005000001041")
 
   val lspPenalty2: LSPDetails = LateSubmissionPenaltyDetails.active(
-      ReportingPeriod(2027, Some(2)),
+      ReportingPeriod(2027, Some(2), true),
       penaltyOrder = "2"
     ).copy(
       communicationsDate = Some("2023-11-07"),

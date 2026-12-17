@@ -28,7 +28,7 @@ object AA300000A extends UserDetailsData {
   )
 
   val lspPenalty1: LSPDetails = LateSubmissionPenaltyDetails.active(
-    ReportingPeriod(2027, Some(2)),
+    ReportingPeriod(2027, Some(2), true),
     penaltyOrder = "3",
     returnSubmitted = true
   ).withAppealInformation(
@@ -36,12 +36,12 @@ object AA300000A extends UserDetailsData {
   ).withPenaltyNumber("005000001018")
 
   val lspPenalty2: LSPDetails = LateSubmissionPenaltyDetails.active(
-    ReportingPeriod(2027, Some(1)),
+    ReportingPeriod(2027, Some(1), true),
     penaltyOrder = "2"
   ).withPenaltyNumber("005000001053")
 
   val lspPenalty3: LSPDetails = LateSubmissionPenaltyDetails.active(
-    ReportingPeriod(2027, Some(0))
+    ReportingPeriod(2027, Some(0), true)
   ).withAppealInformation(
     AppealInformation.create("Rejected", "Second")
   ).copy(penaltyNumber = "005000001015")

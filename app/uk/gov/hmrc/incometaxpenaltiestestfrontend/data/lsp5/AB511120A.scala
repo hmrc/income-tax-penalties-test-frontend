@@ -29,7 +29,7 @@ object AB511120A extends UserDetailsData {
   )
 
   val lspPenalty1: LSPDetails = LateSubmissionPenaltyDetails.paid(
-      ReportingPeriod(2027, Some(0)),
+      ReportingPeriod(2027, Some(0), true),
       penaltyOrder = "5",
       addAdditionalIncomeSource = true)
     .withPenaltyCategory("T")
@@ -39,7 +39,7 @@ object AB511120A extends UserDetailsData {
     .withPenaltyNumber("005000001055")
   
   val lspPenalty2: LSPDetails = LateSubmissionPenaltyDetails.paid(
-      ReportingPeriod(2026, Some(3)),
+      ReportingPeriod(2026, Some(3), true),
       penaltyOrder = "4",
       addAdditionalIncomeSource = true)
     .withPenaltyCategory("T")
@@ -53,14 +53,14 @@ object AB511120A extends UserDetailsData {
     .withPenaltyNumber("005000001067")
 
   val lspPenalty4: LSPDetails = LateSubmissionPenaltyDetails.active(
-    ReportingPeriod(2026, Some(2)),
+    ReportingPeriod(2026, Some(2), true),
     penaltyOrder = "2",
     returnSubmitted = true,
     addAdditionalIncomeSource = true)
     .withPenaltyNumber("005000001000")
 
   val lspPenalty5: LSPDetails = LateSubmissionPenaltyDetails.active(
-    ReportingPeriod(2026, Some(1)),
+    ReportingPeriod(2026, Some(1), true),
     returnSubmitted = true,
     addAdditionalIncomeSource = true)
     .withPenaltyNumber("005000001027")

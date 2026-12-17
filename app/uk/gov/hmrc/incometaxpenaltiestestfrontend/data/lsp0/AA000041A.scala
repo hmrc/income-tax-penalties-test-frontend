@@ -26,7 +26,7 @@ object AA000041A extends UserDetailsData {
   val lspSummary = LSPSummary()
   private val penaltyNumber: String = "005000001083"
   val lspPenalty1: LSPDetails = LateSubmissionPenaltyDetails.cancelledLateSubmissionPenalty(
-    ReportingPeriod(2027, Some(1)),
+    ReportingPeriod(2027, Some(1), true),
     addAdditionalIncomeSource = true,
     appealLevel = "Second").withPenaltyNumber(penaltyNumber)
 
