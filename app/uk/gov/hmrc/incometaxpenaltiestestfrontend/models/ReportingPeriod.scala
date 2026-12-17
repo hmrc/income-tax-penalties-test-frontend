@@ -19,7 +19,7 @@ package uk.gov.hmrc.incometaxpenaltiestestfrontend.models
 import java.time.LocalDate
 import java.time.format.DateTimeFormatter
 
-case class ReportingPeriod(year: Int, optQuarter: Option[Int], useFullTaxYearDates: Boolean = true) {
+case class ReportingPeriod(year: Int, optQuarter: Option[Int], useFullTaxYearDates: Boolean = false) {
 
   private val reportingPeriodStart = optQuarter match {
     case Some(quarter) => LocalDate.of(year, quarter * 3 + 1, 6)
