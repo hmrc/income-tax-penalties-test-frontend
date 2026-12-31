@@ -1,0 +1,17 @@
+{
+  "idType" : "NINO",
+  "idNumber" : "AB522240B",
+  "payload" : {
+    "identification" : {
+      "referenceNumber" : "AB522240B",
+      "referenceType" : "ITSA"
+    },
+    "obligationDetails" : [ {
+      "status" : "O",
+      "inboundCorrespondenceFromDate" : "2027-10-06",
+      "inboundCorrespondenceToDate" : "2028-01-05",
+      "inboundCorrespondenceDueDate" : "2028-02-07",
+      "periodKey" : "#001"
+    } ]
+  }
+}
