@@ -34,23 +34,23 @@ object AB522240B extends UserDetailsData {
       returnSubmitted = false,
       addAdditionalIncomeSource = true)
     .withPenaltyCategory("T")
-    .withPenaltyNumber("005000001015")
+    .withPenaltyNumber("005000001115")
     .withLspInformalStandover(true)
 
   val lspPenalty2: LSPDetails = LateSubmissionPenaltyDetails.active(
     ReportingPeriod(2027, Some(1)),
     penaltyOrder = "3",
     returnSubmitted = true
-  ).withPenaltyNumber("005000001051")
+  ).withPenaltyNumber("005000001151")
 
   val lspPenalty3: LSPDetails = LateSubmissionPenaltyDetails.active(
     ReportingPeriod(2027, Some(0)),
     penaltyOrder = "2"
-  ).withPenaltyNumber("005000001095")
+  ).withPenaltyNumber("005000001195")
 
   val lspPenalty4: LSPDetails = LateSubmissionPenaltyDetails.active(
     ReportingPeriod(2026, Some(3))
-  ).withPenaltyNumber("005000001086")
+  ).withPenaltyNumber("005000001186")
 
   override val lsp: Option[LSP] = Some(LSP(
     lspSummary = lspSummary,
@@ -65,7 +65,7 @@ object AB522240B extends UserDetailsData {
   override val nino: String = "AB522240B"
   override val description: String = "LSP4 - 4 penalties, threshold penalty due (update not submitted) with Informal Standover"
   override val timemachineDate: String = "03/03/2028"
-  override val mtdItId: String = "XTIT12345511140"
-  override val utr: String = "0000511140"
+  override val mtdItId: String = "XTIT12345511141"
+  override val utr: String = "0000511141"
 }
 
