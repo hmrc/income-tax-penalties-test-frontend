@@ -30,6 +30,7 @@ case class LSPDetails(penaltyNumber: String,
                       fapIndicator: Option[String] = None,
                       expiryReason: Option[String] = None,
                       communicationsDate: Option[String] = None,
+                      lspInformalStandover: Option[Boolean] = None,
                       lateSubmissions: Option[Seq[LateSubmission]] = None,
                       appealInformation: Option[Seq[AppealInformation]] = None,
                       chargeReference: Option[String] = None,
@@ -61,6 +62,9 @@ case class LSPDetails(penaltyNumber: String,
 
   def withExpiryReason(reason: String): LSPDetails =
     copy(expiryReason = Some(reason))
+
+  def withLspInformalStandover(value: Boolean): LSPDetails =
+    copy(lspInformalStandover = Some(value))
 }
 
 object LSPDetails {
